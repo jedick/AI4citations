@@ -66,7 +66,7 @@ The integrity of scientific literature depends on citations that are supported b
 This app is part of a comprehensive ML engineering ecosystem:
 
 - **🏗️ [MLE Capstone Project](https://github.com/jedick/MLE-capstone-project)** - Complete ML pipeline with baselines, evaluation, and deployment
-- **📦 [pyvers Package](https://github.com/jedick/pyvers)** - Python package for training claim verification models
+- **📦 [pyvers Package](https://github.com/jedick/MLE-capstone-project/tree/main/pyvers)** - Python package for training claim verification models
 - **🤖 [Fine-tuned Model](https://huggingface.co/jedick/DeBERTa-v3-base-mnli-fever-anli-scifact-citint)** - Production model on Hugging Face
 
 ## ⚡ Key Features
